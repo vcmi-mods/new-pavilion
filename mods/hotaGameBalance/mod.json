@@ -15,13 +15,13 @@
 	],
 	"english" : {
 		"translations" : [
-			"translations/english.json"
+			"translation/english.json"
 		]
 	},
 	"polish" : {
 		"name" : "Zgodność z balansem bohaterów HotA",
 		"translations" : [
-			"translations/polish.json"
+			"translation/polish.json"
 		]
 	}
 }
