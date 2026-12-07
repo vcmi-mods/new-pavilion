@@ -322,5 +322,10 @@
 	},
 	"translations" : [
 		"translation/wikiEnglish.json"
-	]
+	],
+	"ukrainian" : {
+		"translations" : [
+			"translation/ukrainian.json"
+		]
+	}
 }

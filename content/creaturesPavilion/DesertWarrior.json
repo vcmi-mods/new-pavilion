@@ -65,7 +65,7 @@
 					}
 				],
 				"propagator" : "HERO",
-				"description" : "Sand Runner: +150 movement on sand/dunes at turn start; no stacking",
+				"description" : "{Sand Runner}\nBoosts Hero's movement by 150 points when starting turn on sandy terrains",
 				"icon" : "bonusiconsPavilion/nomads.png"
 			},
 
@@ -75,7 +75,7 @@
 				"addInfo" : {
 					"spell" : "desertBlessing"
 				},
-				"description" : "Desert Blessing: +2 Attack, Defense and Speed on sand/dunes",
+				"description" : "{Desert Blessing}\nBoosts Attack, Defense and Speed by 2 on sandy terrains",
 				"icon" : "spellsPavilion/DesertBlessingEffect"
 			}
 		}

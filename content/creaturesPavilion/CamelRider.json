@@ -68,7 +68,7 @@
 					}
 				],
 				"propagator" : "HERO",
-				"description" : "Sand Runner: +150 movement on sand/dunes at turn start; no stacking",
+				"description" : "{Sand Runner}\nBoosts Hero's movement by 150 points when starting turn on sandy terrains",
 				"icon" : "bonusiconsPavilion/nomads.png"
 			}
 		},

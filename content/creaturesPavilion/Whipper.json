@@ -65,7 +65,7 @@
 					"filteredCreature" : "whipper"
 				},
 				"stacking" : "base",
-				"description" : "Gold: 2/day; 4 in town garrison",
+				"description" : "{Generate Gold}\nEach Whipper produces 2 pieces of gold every day or 4 pieces if it's stationed in town",
 				"icon" : "bonusiconsPavilion/gold.png"
 			},
 
