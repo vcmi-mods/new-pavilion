@@ -1,189 +1,199 @@
 {
-	"name" : "Pavilion",
-	"author" : "Bastion New Town Group, edeksumo, New Pawulon Team, Acid Cave community, VCMI community",
-	"contact" : "madaosoul@gmail.com",
-	"version" : "2.9.99",
-	"modType" : "Town",
-	"compatibility" : {
-		"min" : "1.8.0"
+	"name": "Pavilion",
+	"author": "Bastion New Town Group, edeksumo, New Pawulon Team, Acid Cave community, VCMI community",
+	"contact": "madaosoul@gmail.com",
+	"version": "2.9.100",
+	"modType": "Town",
+	"compatibility": {
+		"min": "1.8.0"
 	},
-	"changelog" : {
-		"2.9.99" : [
+	"changelog": {
+		"2.9.100": [
+			"Updated for VCMI 1.8, with improved creature AI and combat strength ratings.",
+			"Reworked Stack Experience bonuses for Whippers, Wadjets, Camel Riders and Priestesses, including improved retaliation, unlimited healing without resurrection, corrected poison and jousting progression, and revised spellcasting bonuses.",
+			"Fixed Ammut jousting and Sun Ammut Life Eater health gain after damaging melee attacks. Cruel Fate now also prevents Animate Dead.",
+			"Fixed Jaffa's Meteor Shower specialty and Seref's opening Fire Shield mastery. Zamonth can now transform undead creatures from other mods into Mummies.",
+			"Improved the Emergency Tent: it can heal minor wounds and temporarily resurrect creatures with partial health.",
+			"Fixed terrain and movement interactions: sand remains native to Pavilion, Sand Runner bonuses no longer stack, and Ziggurat retains its existing terrains when Dunes is enabled.",
+			"Added optional HotA Game Balance Heroes compatibility for six creature specialists and Jaffa.",
+			"Expanded the in-game guide with 21 localized Wiki Glossary articles, clearer creature abilities, hero specialties and veteran bonuses. Updated English and Polish translations and restored missing French and Russian translations."
+		],
+		"2.9.99": [
 			"Update to vcmi-1.8 format"
 		],
-		"2.9.98" : [
+		"2.9.98": [
 			"Updated Czech translation",
 			"Removed obsolete strings in all languages"
 		],
-		"2.9.97" : [
+		"2.9.97": [
 			"Updated Scarab dwelling visual",
 			"Added fully working custom mine - Big Crystal Cavern",
 			"Added Desert Dwarves and Carpet Whisperers",
 			"Updated Ziggurat"
 		],
-		"2.9.96" : [
+		"2.9.96": [
 			"Updated Wadjets portraits"
 		],
-		"2.9.95" : [
+		"2.9.95": [
 			"Added missing ScalesAttackEffect graphics",
 			"Fixed few glitches in buildings order"
 		],
-		"2.9.94" : [
+		"2.9.94": [
 			"Converted BMP2PNG",
 			"Updated screenshots"
 		],
-		"2.9.93" : [
+		"2.9.93": [
 			"Moved mod to root",
 			"Moved translation files",
 			"Added new mod description",
 			"Updated Czech translation"
 		],
-		"2.9.92" : [
+		"2.9.92": [
 			"Fix console warnings"
 		],
-		"2.9.91" : [
+		"2.9.91": [
 			"Adjust for RMG multilayers feature"
 		],
-		"2.9.90" : [
+		"2.9.90": [
 			"New Wadjet visuals",
 			"Overall buffs",
 			"Adjusted Polish translation"
 		],
-		"2.9.88" : [
+		"2.9.88": [
 			"Added flagport frames (Kingdom Overwiev window)",
 			"Add formatter"
 		],
-		"2.9.87" : [
+		"2.9.87": [
 			"New icon for Scarab's Luck ability"
 		],
-		"2.9.86" : [
+		"2.9.86": [
 			"Added some new ability custom icons"
 		],
-		"2.9.85" : [
+		"2.9.85": [
 			"Yet another update for recent vcmi-1.7 format changes"
 		],
-		"2.9.84" : [
+		"2.9.84": [
 			"Another update for recent vcmi-1.7 format changes"
 		],
-		"2.9.83" : [
+		"2.9.83": [
 			"Update to vcmi-1.7 format"
 		],
-		"2.9.82" : [
+		"2.9.82": [
 			"Fixed unused death animations and glitching town theme"
 		],
-		"2.9.80" : [
+		"2.9.80": [
 			"Small fixes is desert objects messages"
 		],
-		"2.9.79" : [
+		"2.9.79": [
 			"Adjusted aivalues from the pvp mod; corrected scarab description in all languages"
 		],
-		"2.9.78" : [
+		"2.9.78": [
 			"kdmcser fixes for dessert objects"
 		],
-		"2.9.77" : [
+		"2.9.77": [
 			"Hero ids and specialty standarisation, added Emergency Tent"
 		],
-		"2.9.76" : [
+		"2.9.76": [
 			"Updated Polish translation"
 		],
-		"2.9.74" : [
+		"2.9.74": [
 			"Update Snake Temple and Ziggurat creature banks to vcmi-1.6 format"
 		],
-		"2.9.73" : [
+		"2.9.73": [
 			"Added basic wikipedia",
 			"Fix for commander spell resistance ability",
 			"Removed campaing due to numerous bugs"
 		],
-		"2.9.72" : [
+		"2.9.72": [
 			"Added campaign Wars of the Dessert made by Fabrice-TIERCELIN"
 		],
-		"2.9.71" : [
+		"2.9.71": [
 			"Fix Grail not to produce gold"
 		],
-		"2.9.70" : [
+		"2.9.70": [
 			"Update to vcmi-1.6 format"
 		],
-		"2.9.63" : [
+		"2.9.63": [
 			"Czech translation by George King"
 		],
-		"2.9.62" : [
+		"2.9.62": [
 			"Updated Portuguese translation"
 		],
-		"2.9.61" : [
+		"2.9.61": [
 			"Updated chinese translation by kdmcser"
 		],
-		"2.9.60" : [
+		"2.9.60": [
 			"Updated russian translation"
 		],
-		"2.9.59" : [
+		"2.9.59": [
 			"Russian translation by Anton Sergeew"
 		],
-		"2.9.58" : [
+		"2.9.58": [
 			"Fixed Polish translation of Anubis ability"
 		],
-		"2.9.57" : [
+		"2.9.57": [
 			"Portuguese translation added"
 		],
-		"2.9.56" : [
+		"2.9.56": [
 			"Minor hero specialty fixes, add pavilion special aid tent support to original H3 tent specialists"
 		],
-		"2.9.55" : [
+		"2.9.55": [
 			"Update chinese translation"
 		],
-		"2.9.54" : [
+		"2.9.54": [
 			"Add biomes configuration for Dunes"
 		],
-		"2.9.53" : [
+		"2.9.53": [
 			"Ziggurat should only be accessible from bottom."
 		],
-		"2.9.52" : [
+		"2.9.52": [
 			"Now only lvl1-lv3 creatures have double week spawning."
 		],
-		"2.9.51" : [
+		"2.9.51": [
 			"Updated french translation"
 		],
-		"2.9.5" : [
+		"2.9.5": [
 			"Fixed the commander and the translations' bugs"
 		],
-		"2.9.4" : [
+		"2.9.4": [
 			"New graphics for Sphinxes and Village Hall (map object)"
 		],
-		"2.9.3" : [
+		"2.9.3": [
 			"Fixed Redwood Observatory"
 		],
-		"2.9.2" : [
+		"2.9.2": [
 			"Update do vcmi-1.4 format"
 		],
-		"2.9.1" : [
+		"2.9.1": [
 			"Update chinese translation"
 		],
-		"2.9.0" : [
+		"2.9.0": [
 			"New sand terrain added",
 			"Polish translation added"
 		],
-		"2.8.3" : [
+		"2.8.3": [
 			"Fixed Scroll of Wisdom"
 		],
-		"2.8.2" : [
+		"2.8.2": [
 			"French translation added",
 			"Fixed boat issues"
 		],
-		"2.8.1" : [
+		"2.8.1": [
 			"Converting to vcmi-1.3 version",
 			"New boat added"
 		],
-		"2.8.0" : [
+		"2.8.0": [
 			"Minor fixes, working special buildings, new graphics for heroes and Camel Riders."
 		],
-		"2.7.2" : [
+		"2.7.2": [
 			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
 		],
-		"2.7.1" : [
+		"2.7.1": [
 			"Update to vcmi-1.2"
 		]
 	},
-	"conflicts" : [],
-	"factions" : [
+	"conflicts": [],
+	"factions": [
 		"townPavilion/structures.json",
 		"townPavilion/faction.json",
 		"townPavilion/buildings.json",
@@ -191,7 +201,7 @@
 		"townPavilion/spells.json",
 		"townPavilion/puzzle.json"
 	],
-	"creatures" : [
+	"creatures": [
 		"creaturesPavilion/Whipper.json",
 		"creaturesPavilion/Overseer.json",
 		"creaturesPavilion/Wadjet.json",
@@ -212,7 +222,10 @@
 		"creaturesPavilion/wiki.json",
 		"artifactsPavilion/emergencyTentCreature.json"
 	],
-	"spells" : [
+	"scripts": [
+		"config/lifeEaterAfterAttack.json"
+	],
+	"spells": [
 		"spellsPavilion/BlessingSeal.json",
 		"spellsPavilion/GodScaleAttack.json",
 		"spellsPavilion/GodScaleDefence.json",
@@ -220,16 +233,17 @@
 		"spellsPavilion/specSlow.json",
 		"spellsPavilion/tentBoost.json",
 		"spellsPavilion/moat.json",
-		"spellsPavilion/desertBlessing.json"
+		"spellsPavilion/desertBlessing.json",
+		"spellsPavilion/wadjetHealing.json"
 	],
-	"skills" : [
+	"skills": [
 		"spellsPavilion/tentBoostSkill.json"
 	],
-	"heroClasses" : [
+	"heroClasses": [
 		"classesPavilion/Vizier.json",
 		"classesPavilion/Embalmer.json"
 	],
-	"heroes" : [
+	"heroes": [
 		"heroesPavilion/Amanra.json",
 		"heroesPavilion/Amesh.json",
 		"heroesPavilion/Azarias.json",
@@ -249,12 +263,12 @@
 		"heroesPavilion/Bast.json",
 		"heroesPavilion/Varn.json"
 	],
-	"objects" : [
+	"objects": [
 		"objectsPavilion/dwellings.json",
 		"objectsPavilion/ziggurat.json",
 		"boatPavilion/boats.json"
 	],
-	"artifacts" : [
+	"artifacts": [
 		"artifactsPavilion/staffOfSand.json",
 		"artifactsPavilion/goldenScarab.json",
 		"artifactsPavilion/sunShield.json",
@@ -263,51 +277,50 @@
 		"artifactsPavilion/fireRing.json",
 		"artifactsPavilion/emergencyTentArtifact.json"
 	],
-	"french" : {
-		"name" : "Pavillon",
-		"translations" : [
+	"french": {
+		"name": "Pavillon",
+		"translations": [
 			"translation/french.json"
 		]
 	},
-	"german" : {
-		"name" : "Pavillon",
-		"translations" : [
+	"german": {
+		"name": "Pavillon",
+		"translations": [
 			"translation/german.json"
 		]
 	},
-	"polish" : {
-		"name" : "Pawilon",
-		"translations" : [
-			"translation/polish.json"
+	"polish": {
+		"name": "Pawilon",
+		"translations": [
+			"translation/polish.json",
+			"translation/wikiPolish.json"
 		]
 	},
-	"chinese" : {
-		"name" : "沙堡",
-		"translations" : [
+	"chinese": {
+		"name": "沙堡",
+		"translations": [
 			"translation/chinese.json"
 		]
 	},
-	"portuguese" : {
-		"name" : "Pavilhão",
-		"translations" : [
+	"portuguese": {
+		"name": "Pavilhão",
+		"translations": [
 			"translation/portuguese.json"
 		]
 	},
-	"russian" : {
-		"name" : "Павильон",
-		"translations" : [
+	"russian": {
+		"name": "Павильон",
+		"translations": [
 			"translation/russian.json"
 		]
 	},
-	"czech" : {
-		"name" : "Pavilon",
-		"translations" : [
+	"czech": {
+		"name": "Pavilon",
+		"translations": [
 			"translation/czech.json"
 		]
 	},
-	"ukrainian" : {
-		"translations" : [
-			"translation/ukrainian.json"
-		]
-	}
+	"translations": [
+		"translation/wikiEnglish.json"
+	]
 }

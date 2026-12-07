@@ -34,7 +34,7 @@
 		},
 		"levels" : {
 			"base" : {
-				"range" : "1",
+				"range" : "0",
 				"power" : 1,
 				"cost" : 0,
 				//				"aiValue": 20,
@@ -49,12 +49,13 @@
 							"lifeEffect" : {
 								"type" : "STACK_HEALTH",
 								"val" : 3,
-								"duration" : "N_TURNS"
+								"duration" : "N_TURNS",
+								"turns" : 3
 							}
 						}
 					}
 				},
-				"description" : "The devourer grows stronger with each bite."
+				"description" : "Increases maximum health by 3 per creature for three rounds. Multiple applications stack."
 			},
 			"none" : {},
 			"basic" : {},

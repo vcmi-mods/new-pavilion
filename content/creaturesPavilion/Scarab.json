@@ -9,7 +9,7 @@
 			"min" : 20
 		},
 		"faction" : "neutral",
-		"aiValue" : 50,
+		"aiValue" : 80,
 		"attack" : 3,
 		"cost" : {
 			"gold" : 40
@@ -19,7 +19,7 @@
 			"min" : 1
 		},
 		"defense" : 2,
-		"fightValue" : 50,
+		"fightValue" : 65,
 		"graphics" : {
 			"animation" : "creaturedefsPavilion/scarab.def",
 			"map" : "creaturedefsPavilion/scarabMap.def",
@@ -45,6 +45,7 @@
 		"speed" : 8,
 		"abilities" : {
 			"canFly" : {
+				// TODO icon: FLYING
 				"type" : "FLYING"
 			},
 
@@ -53,7 +54,7 @@
 				"val" : 1,
 				"propagator" : "HERO",
 				"stacking" : "Scarabs",
-				"description" : "{Luck}\nScarabs increase whole army luck by 1",
+				"description" : "Army luck +1; does not stack",
 				"icon" : "bonusiconsPavilion/bonusluckscarab.png"
 			}
 		},

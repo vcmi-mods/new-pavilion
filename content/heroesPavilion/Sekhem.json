@@ -1,7 +1,7 @@
 {
 	"0_sekhem" : {
 		"class" : "vizier",
-		"female" : false,
+		"female" : true,
 
 		"texts" : {
 			"name" : "Sekhem",

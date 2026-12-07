@@ -23,8 +23,8 @@
 		},
 		"growth" : 2,
 		"horde" : 1,
-		"aiValue" : 2000,
-		"fightValue" : 1400,
+		"aiValue" : 2200,
+		"fightValue" : 1650,
 
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
@@ -53,15 +53,19 @@
 		},
 		"abilities" : {
 			"canFly" : {
+				// TODO icon: FLYING
 				"type" : "FLYING"
 			},
 			"magicResistance" : {
+				// TODO icon: MIND_IMMUNITY
 				"type" : "MIND_IMMUNITY"
 			},
 			"buffNegation" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "blessingSeal",
-				"val" : 100
+				"val" : 100,
+				"description" : "Cruel Fate: dispels buffs and blocks listed spells for 3 rounds",
+				"icon" : "spellsPavilion/BlessingSealEffect.png"
 			},
 			"spellDuration" : {
 				"type" : "CREATURE_ENCHANT_POWER",

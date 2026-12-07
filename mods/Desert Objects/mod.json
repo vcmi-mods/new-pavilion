@@ -1,25 +1,30 @@
 {
-	"name" : "Desert Objects",
-	"description" : "Desert-themed objects from the fred's object pack. ",
-
-	"author" : "Fred79",
-	"contact" : "madaosoul@gmail.com",
-	"version" : "0.5.3",
-	"modType" : "Objects",
-
-	"conflicts" : [],
-
-	"objects" : [
+	"name": "Desert Objects",
+	"description": "Desert-themed objects from the fred's object pack. ",
+	"author": "Fred79",
+	"contact": "madaosoul@gmail.com",
+	"version": "0.5.4",
+	"modType": "Objects",
+	"conflicts": [],
+	"objects": [
 		"objectsDesert/desertObjects.json",
 		"objectsDesert/desertMines.json",
 		"objectsDesert/desertBarchanDunes.json",
-
 		"objectsDesert/cursedSands.json",
 		"objectsDesert/grainedSands.json",
 		"objectsDesert/desertPavement.json"
 	],
-	"czech" : {
-		"name" : "Pouštní objekty",
-		"description" : "Objekty s pouštní tematikou z balíčku objektů od Freda."
+	"czech": {
+		"name": "Pouštní objekty",
+		"description": "Objekty s pouštní tematikou z balíčku objektů od Freda."
+	},
+	"polish": {
+		"name": "Obiekty pustynne",
+		"description": "Obiekty pustynne z pakietu obiektów Freda."
+	},
+	"changelog": {
+		"0.5.4": [
+			"Added Polish launcher metadata."
+		]
 	}
 }

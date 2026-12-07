@@ -28,13 +28,14 @@
 		},
 		"abilities" : {
 			"unlockResurrection" : {
+				// TODO icon: HEALER / smellingSalts
 				"type" : "HEALER",
 				"subtype" : "smellingSalts"
 			},
 			"castsAmount" : {
 				"type" : "CASTS",
 				"val" : 99,
-				"valueType" : "INDEPENDENT_MIN"
+				"valueType" : "AT_MOST"
 			},
 			"warMachine" : {
 				"type" : "SIEGE_WEAPON"

@@ -24,7 +24,7 @@
 		},
 		"growth" : 4,
 		"aiValue" : 520,
-		"fightValue" : 480,
+		"fightValue" : 420,
 
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
@@ -81,6 +81,7 @@
 		},
 		"abilities" : {
 			"canShoot" : {
+				// TODO icon: SHOOTER
 				"type" : "SHOOTER"
 			},
 			"healPower" : {
@@ -93,6 +94,7 @@
 				"val" : 3
 			},
 			"healLife" : {
+				// TODO icon: SPELLCASTER / cure
 				"type" : "SPELLCASTER",
 				"subtype" : "cure",
 				"val" : 2

@@ -7,7 +7,7 @@
 			"name" : "Seref",
 			"biography" : "Seref’s fierce, yet protective nature has been widely known ever since she became an initiate. It surprised no one that she was chosen as one of the Goddess’ aspects – a shield that protects Her faithful.",
 			"specialty" : {
-				"description" : "All units in Seref's army are enchanted with Advanced Fire Shield at the beginning of battle.",
+				"description" : "At the beginning of battle, Seref casts Advanced Fire Shield on her army for 2 rounds.",
 				"tooltip" : "Autocast: Fire Shield",
 				"name" : "Fire Shield"
 			}
@@ -55,7 +55,8 @@
 				"fireShield" : {
 					"type" : "OPENING_BATTLE_SPELL",
 					"subtype" : "fireShield",
-					"val" : 2
+					"val" : 2,
+					"addInfo" : 2
 				}
 			}
 		}

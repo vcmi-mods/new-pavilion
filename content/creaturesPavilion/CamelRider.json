@@ -23,8 +23,8 @@
 		},
 		"growth" : 7,
 		"horde" : 3,
-		"aiValue" : 340,
-		"fightValue" : 320,
+		"aiValue" : 320,
+		"fightValue" : 280,
 
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
@@ -60,6 +60,7 @@
 				"type" : "MOVEMENT",
 				"val" : 150,
 				"valueType" : "ADDITIVE_VALUE",
+				"stacking" : "new-pavilion.sandRunner",
 				"limiters" : [
 					{
 						"type" : "CREATURE_TERRAIN_LIMITER",
@@ -67,7 +68,7 @@
 					}
 				],
 				"propagator" : "HERO",
-				"description" : "{Sand Runner}\nBoosts Hero's movement by 150 points when starting turn on sandy terrains",
+				"description" : "Sand Runner: +150 movement on sand/dunes at turn start; no stacking",
 				"icon" : "bonusiconsPavilion/nomads.png"
 			}
 		},

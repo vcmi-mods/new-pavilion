@@ -78,13 +78,16 @@
 		"speed" : 6,
 		"abilities" : {
 			"magicResistance" : {
+				// TODO icon: MAGIC_RESISTANCE
 				"type" : "MAGIC_RESISTANCE",
 				"val" : 40
 			},
 			"shooter" : {
+				// TODO icon: SHOOTER
 				"type" : "SHOOTER"
 			},
 			"noMeleePenalty" : {
+				// TODO icon: NO_MELEE_PENALTY
 				"type" : "NO_MELEE_PENALTY"
 			}
 		}

@@ -75,6 +75,7 @@
 		"speed" : 4,
 		"abilities" : {
 			"magicResistance" : {
+				// TODO icon: SPELL_DAMAGE_REDUCTION / any
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "any",
 				"val" : 5
@@ -92,6 +93,7 @@
 				"val" : 100
 			},
 			"canCast" : {
+				// TODO icon: SPELLCASTER / airShield
 				"type" : "SPELLCASTER",
 				"subtype" : "airShield",
 				"val" : 1

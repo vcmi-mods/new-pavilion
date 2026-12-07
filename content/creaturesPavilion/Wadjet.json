@@ -55,6 +55,7 @@
 		},
 		"abilities" : {
 			"canFly" : {
+				// TODO icon: FLYING
 				"type" : "FLYING"
 			}
 		},

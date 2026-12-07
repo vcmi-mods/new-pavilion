@@ -53,14 +53,8 @@
 		],
 
 		"specialty" : {
-			"bonuses" : {
-				"meteorShower" : {
-					"subtype" : "meteorShower",
-					"type" : "SPECIAL_SPELL_SCALING",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 3
-				}
-			}
+			"spellScalingPercentage" : "meteorShower",
+			"spellScalingVal" : 3
 		}
 	}
 }
