@@ -1,0 +1,135 @@
+{
+	"categories": {
+		"new-pavilion.wiki": {
+			"name": "new-pavilion.wiki.name"
+		}
+	},
+	"entries": {
+		"new-pavilion.wiki.experience": {
+			"name": "new-pavilion.wiki.experience.name",
+			"description": "new-pavilion.wiki.experience.description",
+			"category": "new-pavilion.wiki",
+			"order": 1
+		},
+		"new-pavilion.wiki.rank.whipper": {
+			"name": "new-pavilion.wiki.rank.whipper.name",
+			"description": "new-pavilion.wiki.rank.whipper.description",
+			"category": "new-pavilion.wiki",
+			"order": 2
+		},
+		"new-pavilion.wiki.rank.overseer": {
+			"name": "new-pavilion.wiki.rank.overseer.name",
+			"description": "new-pavilion.wiki.rank.overseer.description",
+			"category": "new-pavilion.wiki",
+			"order": 3
+		},
+		"new-pavilion.wiki.rank.wadjet": {
+			"name": "new-pavilion.wiki.rank.wadjet.name",
+			"description": "new-pavilion.wiki.rank.wadjet.description",
+			"category": "new-pavilion.wiki",
+			"order": 4
+		},
+		"new-pavilion.wiki.rank.venomousWadjet": {
+			"name": "new-pavilion.wiki.rank.venomousWadjet.name",
+			"description": "new-pavilion.wiki.rank.venomousWadjet.description",
+			"category": "new-pavilion.wiki",
+			"order": 5
+		},
+		"new-pavilion.wiki.rank.camelRider": {
+			"name": "new-pavilion.wiki.rank.camelRider.name",
+			"description": "new-pavilion.wiki.rank.camelRider.description",
+			"category": "new-pavilion.wiki",
+			"order": 6
+		},
+		"new-pavilion.wiki.rank.desertWarrior": {
+			"name": "new-pavilion.wiki.rank.desertWarrior.name",
+			"description": "new-pavilion.wiki.rank.desertWarrior.description",
+			"category": "new-pavilion.wiki",
+			"order": 7
+		},
+		"new-pavilion.wiki.rank.sekhmet": {
+			"name": "new-pavilion.wiki.rank.sekhmet.name",
+			"description": "new-pavilion.wiki.rank.sekhmet.description",
+			"category": "new-pavilion.wiki",
+			"order": 8
+		},
+		"new-pavilion.wiki.rank.sekhmetPriestess": {
+			"name": "new-pavilion.wiki.rank.sekhmetPriestess.name",
+			"description": "new-pavilion.wiki.rank.sekhmetPriestess.description",
+			"category": "new-pavilion.wiki",
+			"order": 9
+		},
+		"new-pavilion.wiki.rank.ammut": {
+			"name": "new-pavilion.wiki.rank.ammut.name",
+			"description": "new-pavilion.wiki.rank.ammut.description",
+			"category": "new-pavilion.wiki",
+			"order": 10
+		},
+		"new-pavilion.wiki.rank.sunAmmut": {
+			"name": "new-pavilion.wiki.rank.sunAmmut.name",
+			"description": "new-pavilion.wiki.rank.sunAmmut.description",
+			"category": "new-pavilion.wiki",
+			"order": 11
+		},
+		"new-pavilion.wiki.rank.sphinx": {
+			"name": "new-pavilion.wiki.rank.sphinx.name",
+			"description": "new-pavilion.wiki.rank.sphinx.description",
+			"category": "new-pavilion.wiki",
+			"order": 12
+		},
+		"new-pavilion.wiki.rank.elderSphinx": {
+			"name": "new-pavilion.wiki.rank.elderSphinx.name",
+			"description": "new-pavilion.wiki.rank.elderSphinx.description",
+			"category": "new-pavilion.wiki",
+			"order": 13
+		},
+		"new-pavilion.wiki.rank.anubis": {
+			"name": "new-pavilion.wiki.rank.anubis.name",
+			"description": "new-pavilion.wiki.rank.anubis.description",
+			"category": "new-pavilion.wiki",
+			"order": 14
+		},
+		"new-pavilion.wiki.rank.anubisWarrior": {
+			"name": "new-pavilion.wiki.rank.anubisWarrior.name",
+			"description": "new-pavilion.wiki.rank.anubisWarrior.description",
+			"category": "new-pavilion.wiki",
+			"order": 15
+		},
+		"new-pavilion.wiki.rank.scarab": {
+			"name": "new-pavilion.wiki.rank.scarab.name",
+			"description": "new-pavilion.wiki.rank.scarab.description",
+			"category": "new-pavilion.wiki",
+			"order": 16
+		},
+		"new-pavilion.wiki.heroes": {
+			"name": "new-pavilion.wiki.heroes.name",
+			"description": "new-pavilion.wiki.heroes.description",
+			"category": "new-pavilion.wiki",
+			"order": 17
+		},
+		"new-pavilion.wiki.artifacts": {
+			"name": "new-pavilion.wiki.artifacts.name",
+			"description": "new-pavilion.wiki.artifacts.description",
+			"category": "new-pavilion.wiki",
+			"order": 18
+		},
+		"new-pavilion.wiki.town": {
+			"name": "new-pavilion.wiki.town.name",
+			"description": "new-pavilion.wiki.town.description",
+			"category": "new-pavilion.wiki",
+			"order": 19
+		},
+		"new-pavilion.wiki.objects": {
+			"name": "new-pavilion.wiki.objects.name",
+			"description": "new-pavilion.wiki.objects.description",
+			"category": "new-pavilion.wiki",
+			"order": 20
+		},
+		"new-pavilion.wiki.commander": {
+			"name": "new-pavilion.wiki.commander.name",
+			"description": "new-pavilion.wiki.commander.description",
+			"category": "new-pavilion.wiki",
+			"order": 21
+		}
+	}
+}

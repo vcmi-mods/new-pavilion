@@ -110,19 +110,22 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ADDITIONAL_RETALIATION"
+					"type" : "ADDITIONAL_RETALIATION",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: ADDITIONAL_RETALIATION
+					"description" : "Extra retaliations"
 				},
 				"values" : [
 					0,
 					0,
-					0,
 					1,
 					1,
 					1,
 					1,
-					1,
-					1,
-					2
+					2,
+					2,
+					3,
+					3
 				]
 			}
 		]
@@ -239,7 +242,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ADDITIONAL_RETALIATION"
+					"type" : "ADDITIONAL_RETALIATION",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: ADDITIONAL_RETALIATION
+					"description" : "Extra retaliations"
 				},
 				"values" : [
 					0,
@@ -256,7 +262,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "CHARGE_IMMUNITY"
+					"type" : "CHARGE_IMMUNITY",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: CHARGE_IMMUNITY
+					"description" : "Immune to jousting"
 				},
 				"values" : [
 					false,
@@ -385,19 +394,44 @@
 			},
 			{
 				"bonus" : {
-					"type" : "HEALER"
+					"type" : "HEALER",
+					"subtype" : "wadjetHealing",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: HEALER / wadjetHealing
+					"description" : "Heals wounded allies"
 				},
 				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPECIFIC_SPELL_POWER",
+					"subtype" : "wadjetHealing",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: SPECIFIC_SPELL_POWER / wadjetHealing
+					"description" : "Healing HP per creature"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3
 				]
 			}
 		]
@@ -519,7 +553,10 @@
 					"addInfo" : [
 						1,
 						2
-					]
+					],
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: SPELL_AFTER_ATTACK / poison
+					"description" : "Extra poison chance on hit"
 				},
 				"values" : [
 					5,
@@ -648,21 +685,22 @@
 			},
 			{
 				"bonus" : {
-					"type" : "NO_TERRAIN_PENALTY",
-					"subtype" : "sand",
-					"propagator" : "HERO"
+					"type" : "JOUSTING",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: JOUSTING
+					"description" : "Jousting: extra damage per hex"
 				},
 				"values" : [
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					5,
+					7,
+					7
 				]
 			}
 		]
@@ -779,7 +817,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "DOUBLE_DAMAGE_CHANCE"
+					"type" : "DOUBLE_DAMAGE_CHANCE",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: DOUBLE_DAMAGE_CHANCE
+					"description" : "Chance of double damage"
 				},
 				"values" : [
 					0,
@@ -909,19 +950,22 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_DAMAGE_REDUCTION",
-					"subtype" : "any"
+					"subtype" : "any",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: SPELL_DAMAGE_REDUCTION / any
+					"description" : "Reduces spell damage"
 				},
 				"values" : [
 					0,
 					0,
 					0,
 					0,
-					100,
-					100,
-					100,
-					100,
-					100,
-					100
+					25,
+					25,
+					50,
+					50,
+					75,
+					75
 				]
 			},
 			{
@@ -929,9 +973,12 @@
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "forgetfulness",
 					"addInfo" : [
-						3,
-						2
-					]
+						2,
+						1
+					],
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: SPELL_AFTER_ATTACK / forgetfulness
+					"description" : "Chance of Advanced Forgetfulness on shot"
 				},
 				"values" : [
 					5,
@@ -944,6 +991,26 @@
 					20,
 					25,
 					30
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CASTS",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: CASTS
+					"description" : "Extra Cure casts"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
 				]
 			}
 		]
@@ -1061,7 +1128,10 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_DAMAGE_REDUCTION",
-					"subtype" : "any"
+					"subtype" : "any",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: SPELL_DAMAGE_REDUCTION / any
+					"description" : "Reduces spell damage"
 				},
 				"values" : [
 					0,
@@ -1070,10 +1140,10 @@
 					0,
 					0,
 					0,
-					0,
-					0,
-					100,
-					100
+					25,
+					25,
+					50,
+					50
 				]
 			},
 			{
@@ -1081,9 +1151,12 @@
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "forgetfulness",
 					"addInfo" : [
-						3,
-						2
-					]
+						2,
+						1
+					],
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: SPELL_AFTER_ATTACK / forgetfulness
+					"description" : "Chance of Advanced Forgetfulness on shot"
 				},
 				"values" : [
 					0,
@@ -1100,7 +1173,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "SHOTS"
+					"type" : "SHOTS",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: SHOTS
+					"description" : "Extra shots"
 				},
 				"values" : [
 					0,
@@ -1229,7 +1305,11 @@
 			},
 			{
 				"bonus" : {
-					"type" : "JOUSTING"
+					"type" : "JOUSTING",
+					"val" : 5,
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: JOUSTING
+					"description" : "Jousting: +5% damage per hex"
 				},
 				"values" : [
 					false,
@@ -1246,7 +1326,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ADDITIONAL_ATTACK"
+					"type" : "ADDITIONAL_ATTACK",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: ADDITIONAL_ATTACK
+					"description" : "Extra melee attack"
 				},
 				"values" : [
 					0,
@@ -1375,7 +1458,11 @@
 			},
 			{
 				"bonus" : {
-					"type" : "JOUSTING"
+					"type" : "JOUSTING",
+					"val" : 5,
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: JOUSTING
+					"description" : "Jousting: +5% damage per hex"
 				},
 				"values" : [
 					false,
@@ -1392,7 +1479,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ADDITIONAL_ATTACK"
+					"type" : "ADDITIONAL_ATTACK",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: ADDITIONAL_ATTACK
+					"description" : "Extra melee attack"
 				},
 				"values" : [
 					0,
@@ -1410,8 +1500,11 @@
 			{
 				"bonus" : {
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
-					"val" : 0
+					"valueType" : "AT_MOST",
+					"val" : 0,
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: FEARFUL
+					"description" : "Immune to fear"
 				},
 				"values" : [
 					false,
@@ -1540,7 +1633,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "TWO_HEX_ATTACK_BREATH"
+					"type" : "TWO_HEX_ATTACK_BREATH",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: TWO_HEX_ATTACK_BREATH
+					"description" : "Breath hits unit behind target"
 				},
 				"values" : [
 					false,
@@ -1557,7 +1653,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "MAGIC_RESISTANCE"
+					"type" : "MAGIC_RESISTANCE",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: MAGIC_RESISTANCE
+					"description" : "Chance to resist hostile spells"
 				},
 				"values" : [
 					0,
@@ -1686,7 +1785,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "TWO_HEX_ATTACK_BREATH"
+					"type" : "TWO_HEX_ATTACK_BREATH",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: TWO_HEX_ATTACK_BREATH
+					"description" : "Breath hits unit behind target"
 				},
 				"values" : [
 					false,
@@ -1703,7 +1805,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "MAGIC_RESISTANCE"
+					"type" : "MAGIC_RESISTANCE",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: MAGIC_RESISTANCE
+					"description" : "Chance to resist hostile spells"
 				},
 				"values" : [
 					0,
@@ -1832,7 +1937,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "MANA_CHANNELING"
+					"type" : "MANA_CHANNELING",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: MANA_CHANNELING
+					"description" : "Recovers part of enemy spell cost"
 				},
 				"values" : [
 					0,
@@ -1849,11 +1957,14 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "airShield"
-					}
+					},
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: BATTLE_EVENT_TRIGGER / enchanted
+					"description" : "Air Shield renewed each round"
 				},
 				"values" : [
 					1,
@@ -1870,7 +1981,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "CHANGES_SPELL_COST_FOR_ENEMY"
+					"type" : "CHANGES_SPELL_COST_FOR_ENEMY",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: CHANGES_SPELL_COST_FOR_ENEMY
+					"description" : "Enemy spells cost more mana"
 				},
 				"values" : [
 					0,
@@ -1999,7 +2113,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "MANA_DRAIN"
+					"type" : "MANA_DRAIN",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: MANA_DRAIN
+					"description" : "Drains enemy mana once per round"
 				},
 				"values" : [
 					0,
@@ -2016,11 +2133,14 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "airShield"
-					}
+					},
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: BATTLE_EVENT_TRIGGER / enchanted
+					"description" : "Air Shield renewed each round"
 				},
 				"values" : [
 					0,
@@ -2037,7 +2157,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "CHANGES_SPELL_COST_FOR_ENEMY"
+					"type" : "CHANGES_SPELL_COST_FOR_ENEMY",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: CHANGES_SPELL_COST_FOR_ENEMY
+					"description" : "Enemy spells cost more mana"
 				},
 				"values" : [
 					0,
@@ -2166,7 +2289,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "LUCK"
+					"type" : "LUCK",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: LUCK
+					"description" : "Extra personal luck"
 				},
 				"values" : [
 					1,
@@ -2183,10 +2309,13 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "fireShield",
 					"val" : 20,
-					"stacking" : "fireShield"
+					"stacking" : "fireShield",
+					// TODO icon: no suitable verified icon in available assets.
+					// TODO icon: BATTLE_EVENT_TRIGGER / fireShield
+					"description" : "Fire Shield: reflects 20% melee damage"
 				},
 				"values" : [
 					false,

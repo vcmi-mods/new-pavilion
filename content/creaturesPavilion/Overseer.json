@@ -61,7 +61,7 @@
 					"filteredCreature" : "overseer"
 				},
 				"stacking" : "upgrade",
-				"description" : "{Generate Gold}\nEach Overseer produces 3 pieces of gold every day or 6 pieces if it's stationed in town",
+				"description" : "Gold: 3/day; 6 in town garrison",
 				"icon" : "bonusiconsPavilion/gold.png"
 			},
 

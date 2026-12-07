@@ -34,7 +34,7 @@
 
 		"levels" : {
 			"base" : {
-				"description" : "{Specialist's Slow}\n\nReduces the speed of the selected enemy unit.\n\n(Effect is increased by 10% for lv 1-6 creatures.)\n",
+				"description" : "Reduces the speed of the selected enemy unit by 25%. Non-KING creatures receive an additional flat -1 Speed; the bonuses respect immunity to Slow.",
 				"cost" : 6,
 				"power" : 0,
 				//					"aiValue": 20,
@@ -89,11 +89,11 @@
 
 			"none" : {},
 			"basic" : {
-				"description" : "{Basic Spec. Slow}\n\nReduces the speed of the selected enemy unit.\n\n(Effect is increased by 10% for lv 1-6 creatures.)\n",
+				"description" : "Reduces the speed of the selected enemy unit by 25%. Non-KING creatures receive an additional flat -1 Speed; the bonuses respect immunity to Slow.",
 				"cost" : 5
 			},
 			"advanced" : {
-				"description" : "{Advanced Spec. Slow}\n\nReduces the speed of the selected enemy unit.\n\nEffect is twice that of Basic Slow and increased by 10% for lv 1-6 creatures.\n",
+				"description" : "Reduces the speed of the selected enemy unit by 50%. Non-KING creatures receive an additional flat -1 Speed; the bonuses respect immunity to Slow.",
 				"cost" : 5,
 				"battleEffects" : {
 					"specialistsSlow" : {
@@ -108,7 +108,7 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Spec. Slow}\n\nReduces the speed of all enemy units.\n\nEffect is twice that of Basic Slow and increased by 10% for lv 1-6 creatures.\n",
+				"description" : "Reduces the speed of all enemy units by 50%. Non-KING creatures receive an additional flat -1 Speed; the bonuses respect immunity to Slow.",
 				"cost" : 5,
 				"range" : "X",
 				"battleEffects" : {

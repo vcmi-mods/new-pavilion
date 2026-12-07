@@ -23,8 +23,8 @@
 			"mercury" : 2
 		},
 		"growth" : 1,
-		"aiValue" : 7200,
-		"fightValue" : 3850,
+		"aiValue" : 7500,
+		"fightValue" : 5500,
 
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
@@ -53,27 +53,33 @@
 		},
 		"abilities" : {
 			"advancedSlayer" : {
+				// TODO icon: KING
 				"type" : "KING",
 				"val" : 2
 			},
 			"earthImmunity" : {
+				// TODO icon: SPELL_SCHOOL_IMMUNITY / earth
 				"type" : "SPELL_SCHOOL_IMMUNITY",
 				"subtype" : "earth"
 			},
 			"levitate" : {
+				// TODO icon: FLYING / movementFlying
 				"type" : "FLYING",
 				"subtype" : "movementFlying"
 			},
 			"godScalesAttack" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "godScaleAttack",
-				"val" : 20
+				"val" : 20,
+				"description" : "God's Scales: 20% chance to reduce Attack for 2 rounds",
+				"icon" : "spellsPavilion/ScalesAttackEffect.png"
 			},
 			"spellDuration" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 2
 			},
 			"regenerate" : {
+				// TODO icon: HP_REGENERATION
 				"type" : "HP_REGENERATION",
 				"val" : 60
 			}

@@ -1,7 +1,7 @@
 {
 	"new-pavilion:pavilion" : {
-		"nativeTerrain" : [
-			"dunes"
-		]
+		"nativeTerrain" : {
+			"append" : "dunes"
+		}
 	}
 }

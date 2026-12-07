@@ -22,8 +22,8 @@
 			"gold" : 500
 		},
 		"growth" : 3,
-		"aiValue" : 1000,
-		"fightValue" : 800,
+		"aiValue" : 1150,
+		"fightValue" : 1050,
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
 			"mapAttackFromRight" : "creaturedefsPavilion/mapattack/amt1advX",
@@ -53,6 +53,7 @@
 		},
 		"abilities" : {
 			"noRetaliate" : {
+				// TODO icon: BLOCKS_RETALIATION
 				"type" : "BLOCKS_RETALIATION"
 			}
 		},

@@ -23,8 +23,8 @@
 		},
 		"growth" : 7,
 		"horde" : 3,
-		"aiValue" : 340,
-		"fightValue" : 320,
+		"aiValue" : 350,
+		"fightValue" : 300,
 
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
@@ -57,6 +57,7 @@
 				"type" : "MOVEMENT",
 				"val" : 150,
 				"valueType" : "ADDITIVE_VALUE",
+				"stacking" : "new-pavilion.sandRunner",
 				"limiters" : [
 					{
 						"type" : "CREATURE_TERRAIN_LIMITER",
@@ -64,17 +65,18 @@
 					}
 				],
 				"propagator" : "HERO",
-				"description" : "{Sand Runner}\nBoosts Hero's movement by 150 points when starting turn on sandy terrains",
+				"description" : "Sand Runner: +150 movement on sand/dunes at turn start; no stacking",
 				"icon" : "bonusiconsPavilion/nomads.png"
 			},
 
 			"desertBlessing" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
 					"spell" : "desertBlessing"
 				},
-				"description" : "{Desert Blessing}\nBoosts Attack, Defense and Speed by 2 on sandy terrains"
+				"description" : "Desert Blessing: +2 Attack, Defense and Speed on sand/dunes",
+				"icon" : "spellsPavilion/DesertBlessingEffect"
 			}
 		}
 	}

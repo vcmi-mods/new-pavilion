@@ -48,7 +48,7 @@
 								"type" : "PRIMARY_SKILL",
 								"subtype" : "defence",
 								"val" : 0,
-								"valueType" : "INDEPENDENT_MIN",
+								"valueType" : "AT_MOST",
 								"duration" : "N_TURNS"
 							}
 						}

@@ -197,10 +197,7 @@
 				"horde1Upgr" : {
 					"description" : "The Swarm increases Venomous Wadjets production by 4 per week.",
 					"name" : "Swarm",
-					"cost" : {
-						"ore" : 10,
-						"gold" : 2000
-					},
+					"cost" : {},
 					"requires" : [
 						"allOf",
 						[
@@ -213,7 +210,7 @@
 					"upgrades" : "dwellingUpLvl2"
 				},
 				"special1" : {
-					"description" : "The Idol gives every visiting hero 1500 experience points.",
+					"description" : "The Idol grants each hero 1500 experience points once per town.",
 					"name" : "Idol",
 					"configuration" : {
 						"visitMode" : "hero",

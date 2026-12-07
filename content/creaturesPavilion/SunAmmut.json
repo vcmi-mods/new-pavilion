@@ -22,8 +22,8 @@
 			"gold" : 600
 		},
 		"growth" : 3,
-		"fightValue" : 1100,
-		"aiValue" : 1300,
+		"fightValue" : 1250,
+		"aiValue" : 1400,
 
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
@@ -51,14 +51,15 @@
 		},
 		"abilities" : {
 			"noRetaliate" : {
+				// TODO icon: BLOCKS_RETALIATION
 				"type" : "BLOCKS_RETALIATION"
 			},
 
 			"lifeEater" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "lifeEater",
-				"val" : 100,
-				"duration" : "N_TURNS"
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "lifeEaterAfterAttack",
+				"description" : "Life Eater: +3 max HP/unit per damaging melee hit; 3 rounds; stacks",
+				"icon" : "spellsPavilion/LifeEaterEffect.png"
 			}
 		},
 		"stackExperience" : []

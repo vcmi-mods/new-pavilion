@@ -23,8 +23,8 @@
 		},
 		"growth" : 9,
 		"horde" : 4,
-		"aiValue" : 200,
-		"fightValue" : 190,
+		"aiValue" : 250,
+		"fightValue" : 210,
 
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
@@ -52,9 +52,11 @@
 		},
 		"abilities" : {
 			"canFly" : {
+				// TODO icon: FLYING
 				"type" : "FLYING"
 			},
 			"poisonous" : {
+				// TODO icon: SPELL_AFTER_ATTACK / poison
 				"addInfo" : [
 					2,
 					2

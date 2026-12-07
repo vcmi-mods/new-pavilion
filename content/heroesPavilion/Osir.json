@@ -7,7 +7,7 @@
 			"name" : "Osir",
 			"biography" : "Osir’s family wealth allowed his healing talents to bloom under the tutelage of most esteemed priests. Sometimes, he ponders his unfulfilled ambition to become a powerful magus, but he takes great pride in his craft and eagerly aids the weak and the ill.",
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to First Aid skill.",
+				"description" : "Receives a 5% bonus per hero level to the healing power provided by First Aid skill for the First Aid Tent and Emergency Tent.",
 				"tooltip" : "Secondary Skill Bonus: First Aid",
 				"name" : "First Aid"
 			}

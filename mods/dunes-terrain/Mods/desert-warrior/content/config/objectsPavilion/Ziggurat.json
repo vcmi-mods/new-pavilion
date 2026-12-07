@@ -4,10 +4,9 @@
 			"sphinxZiggurat" : {
 				"templates" : {
 					"base" : {
-						"allowedTerrains" : [
-							"sand",
-							"dunes"
-						]
+						"allowedTerrains" : {
+							"append" : "dunes"
+						}
 					}
 				}
 			}

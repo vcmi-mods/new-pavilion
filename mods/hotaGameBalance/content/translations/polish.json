@@ -1,0 +1,9 @@
+{
+	"hero.new-pavilion.0_marzum.specialty.description": "Zwiększa szybkość Biczowników i Nadzorców o 1, a ich atak i obronę o 10% za każdy poziom bohatera.",
+	"hero.new-pavilion.0_azarias.specialty.description": "Zwiększa szybkość Uadżetów i Jadowitych Uadżetów o 1, a ich atak i obronę o 20% za każde 2 poziomy bohatera (zaokrąglając w dół).",
+	"hero.new-pavilion.1_menet.specialty.description": "Zwiększa szybkość Kocich i Wysokich Kapłanek o 1, a ich atak i obronę o 20% za każde 4 poziomy bohatera (zaokrąglając w dół).",
+	"hero.new-pavilion.0_cassandra.specialty.description": "Zwiększa szybkość Ammutów i Wygłodniałych Ammutów o 1, a ich atak i obronę o 20% za każde 5 poziomów bohatera (zaokrąglając w dół).",
+	"hero.new-pavilion.0_amesh.specialty.description": "Zwiększa szybkość Sfinksów i Sfinksów Wyroczni o 1, a ich atak i obronę o 20% za każde 6 poziomów bohatera (zaokrąglając w dół).",
+	"hero.new-pavilion.0_varn.specialty.description": "Zwiększa szybkość Anubian i Namaszczonych Anubian o 1, a ich atak i obronę o 20% za każde 7 poziomów bohatera (zaokrąglając w dół).",
+	"hero.new-pavilion.1_jaffa.specialty.description": "Rzuca Deszcz meteorytów z obrażeniami zwiększonymi o 5% za każde N poziomów bohatera (zaokrąglając w dół), gdzie N oznacza poziom atakowanego stworzenia."
+}

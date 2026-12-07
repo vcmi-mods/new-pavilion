@@ -7,8 +7,8 @@
 			"name" : "Elspeth",
 			"biography" : "Elspeth braved the endless desert uncountable number of times and seems to know all of its secrets by heart. All of her troops always seem invigorated and filled with unknown force, perhaps thanks to the fabled spring of life?",
 			"specialty" : {
-				"description" : "All creatures receive +5% Health.",
-				"tooltip" : "Passive Bonus: +5% Health",
+				"description" : "All creatures gain +1 base health and +4% base health.",
+				"tooltip" : "Passive Bonus: +1 HP and +4% HP",
 				"name" : "Life Source"
 			}
 		},

@@ -6,6 +6,7 @@
 				"type" : "MOVEMENT",
 				"val" : 150,
 				"valueType" : "ADDITIVE_VALUE",
+				"stacking" : "new-pavilion.sandRunner",
 				"limiters" : [
 					{
 						"type" : "CREATURE_TERRAIN_LIMITER",
@@ -25,6 +26,7 @@
 				"type" : "MOVEMENT",
 				"val" : 150,
 				"valueType" : "ADDITIVE_VALUE",
+				"stacking" : "new-pavilion.sandRunner",
 				"limiters" : [
 					{
 						"type" : "CREATURE_TERRAIN_LIMITER",

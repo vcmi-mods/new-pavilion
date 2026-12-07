@@ -32,7 +32,7 @@
 
 		"levels" : {
 			"base" : {
-				"description" : "A charm dispelling and blocking benign magic.",
+				"description" : "Dispels beneficial effects and blocks 23 standard spells, including Cure, Resurrection and Animate Dead. Dispel remains available.",
 				"cost" : 0,
 				"power" : 1,
 				//				"aiValue": 0,
@@ -150,6 +150,12 @@
 							"blessSeal" : {
 								"type" : "SPELL_IMMUNITY",
 								"subtype" : "bless",
+								"addInfo" : 0,
+								"duration" : "N_TURNS"
+							},
+							"animateDeadSeal" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:animateDead",
 								"addInfo" : 0,
 								"duration" : "N_TURNS"
 							},

@@ -23,8 +23,8 @@
 			"mercury" : 1
 		},
 		"growth" : 1,
-		"aiValue" : 3850,
-		"fightValue" : 3650,
+		"aiValue" : 4250,
+		"fightValue" : 3500,
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
 			"mapAttackFromRight" : "creaturedefsPavilion/mapattack/anu1advx",
@@ -55,18 +55,22 @@
 		},
 		"abilities" : {
 			"advancedSlayer" : {
+				// TODO icon: KING
 				"type" : "KING",
 				"val" : 2
 			},
 			"earthImmunity" : {
+				// TODO icon: SPELL_SCHOOL_IMMUNITY / earth
 				"type" : "SPELL_SCHOOL_IMMUNITY",
 				"subtype" : "earth"
 			},
 			"levitate" : {
+				// TODO icon: FLYING / movementFlying
 				"type" : "FLYING",
 				"subtype" : "movementFlying"
 			},
 			"regenerate" : {
+				// TODO icon: HP_REGENERATION
 				"type" : "HP_REGENERATION",
 				"val" : 40
 			}

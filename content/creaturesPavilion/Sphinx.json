@@ -22,8 +22,8 @@
 			"gold" : 900
 		},
 		"growth" : 2,
-		"aiValue" : 1800,
-		"fightValue" : 1000,
+		"aiValue" : 1750,
+		"fightValue" : 1350,
 
 		"graphics" : {
 			// Optional. Images of creatures when attacked on adventure map
@@ -54,9 +54,11 @@
 		},
 		"abilities" : {
 			"canFly" : {
+				// TODO icon: FLYING
 				"type" : "FLYING"
 			},
 			"magicResistance" : {
+				// TODO icon: MIND_IMMUNITY
 				"type" : "MIND_IMMUNITY"
 			}
 		},

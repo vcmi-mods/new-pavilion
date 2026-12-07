@@ -7,7 +7,7 @@
 			"name" : "Zamonth",
 			"biography" : "Zamonth could never accept that necromantic arts had been banned by the priest caste. It was only because of his almost divine status that he was allowed to keep dark tomes containing the forbidden knowledge.",
 			"specialty" : {
-				"description" : "Transforms undead creatures into Mummies.",
+				"description" : "Can transform any undead creature into Mummies, including creatures from other mods, paying the positive recruitment cost difference.",
 				"tooltip" : "Special Upgrade: Mummies",
 				"name" : "Mummies"
 			}
@@ -52,72 +52,12 @@
 		],
 
 		"specialty" : {
-			"base" : {
-				"addInfo" : "mummy",
-				"type" : "SPECIAL_UPGRADE"
-			},
-			"bonuses" : {
-				"skeleton2mummy" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "skeleton",
-							"includeUpgrades" : true
-						}
-					]
-				},
-				"walkingDead2mummy" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "walkingDead",
-							"includeUpgrades" : true
-						}
-					]
-				},
-				"wight2mummy" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "wight",
-							"includeUpgrades" : true
-						}
-					]
-				},
-				"vampire2mummy" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "vampire",
-							"includeUpgrades" : true
-						}
-					]
-				},
-				"lich2mummy" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "lich",
-							"includeUpgrades" : true
-						}
-					]
-				},
-				"blackKnight2mummy" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "blackKnight",
-							"includeUpgrades" : true
-						}
-					]
-				},
-				"boneDragon2mummy" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "boneDragon",
-							"includeUpgrades" : true
-						}
+			"bonuses": {
+				"undeadToMummy": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "core:mummy",
+					"limiters": [
+						"IS_UNDEAD"
 					]
 				}
 			}

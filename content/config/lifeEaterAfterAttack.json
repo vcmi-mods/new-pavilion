@@ -1,0 +1,14 @@
+{
+	"lifeEaterAfterAttack": {
+		"implements": "battleEvent",
+		"script": "battleEvent/pavilionLifeEater",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "Life Eater: gain 3 maximum HP per creature for 3 rounds after each damaging melee hit (cumulative)"
+	}
+}

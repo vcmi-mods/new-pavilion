@@ -2,15 +2,19 @@
 	"duneskCarpetWhisperer" : {
 		"abilities" : {
 			"shoter" : {
+				// TODO icon: SHOOTER
 				"type" : "SHOOTER"
 			},
 			"canFly" : {
+				// TODO icon: FLYING
 				"type" : "FLYING"
 			},
 			"noMeleePenalty" : {
+				// TODO icon: NO_MELEE_PENALTY
 				"type" : "NO_MELEE_PENALTY"
 			},
 			"spellAfterAttack" : {
+				// TODO icon: SPELL_LIKE_ATTACK / spell.magicCarpet
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.magicCarpet",
 				"val" : 1

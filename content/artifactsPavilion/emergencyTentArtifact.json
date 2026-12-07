@@ -9,7 +9,7 @@
 		"slot" : "MACH3",
 		"text" : {
 			"name" : "Emergency Tent",
-			"description" : "{Emergency Tent}\r\n\r\nThe Emergency Tent is sturdier and more efficient than First Aid Tent and revives units until the end of the battle.",
+			"description" : "{Emergency Tent}\r\n\r\nThe Emergency Tent has 150 health, heals wounded allies and temporarily revives fallen creatures. Revived creatures disappear after battle.",
 			"event" : "The Emergency Tent."
 		},
 		"graphics" : {
