@@ -1,9 +1,0 @@
-{
-	"hero.new-pavilion.0_marzum.specialty.description": "Increases the Speed of any Whippers or Overseers by 1 and their Attack and Defense skills by 10% for every hero level.",
-	"hero.new-pavilion.0_azarias.specialty.description": "Increases the Speed of any Wadjets or Venomous Wadjets by 1 and their Attack and Defense skills by 20% for every 2 hero levels (rounded down).",
-	"hero.new-pavilion.1_menet.specialty.description": "Increases the Speed of any Priestesses or High Priestesses by 1 and their Attack and Defense skills by 20% for every 4 hero levels (rounded down).",
-	"hero.new-pavilion.0_cassandra.specialty.description": "Increases the Speed of any Ammuts or Devouring Ammuts by 1 and their Attack and Defense skills by 20% for every 5 hero levels (rounded down).",
-	"hero.new-pavilion.0_amesh.specialty.description": "Increases the Speed of any Sphinxes or Sphinx Oracles by 1 and their Attack and Defense skills by 20% for every 6 hero levels (rounded down).",
-	"hero.new-pavilion.0_varn.specialty.description": "Increases the Speed of any Anubians or Divine Anubians by 1 and their Attack and Defense skills by 20% for every 7 hero levels (rounded down).",
-	"hero.new-pavilion.1_jaffa.specialty.description": "Casts Meteor Shower with Damage increased by 5% for every N hero levels (rounded down), where N is the level of the target creature."
-}

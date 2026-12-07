@@ -52,11 +52,11 @@
 		],
 
 		"specialty" : {
-			"bonuses": {
-				"undeadToMummy": {
-					"type": "SPECIAL_UPGRADE",
-					"addInfo": "core:mummy",
-					"limiters": [
+			"bonuses" : {
+				"undeadToMummy" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:mummy",
+					"limiters" : [
 						"IS_UNDEAD"
 					]
 				}

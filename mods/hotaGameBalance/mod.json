@@ -1,26 +1,26 @@
 {
-	"name": "HotA Game Balance - Heroes compatibility",
-	"description": "Adapts Pavilion creature and Meteor Shower specialties to HotA Game Balance.",
-	"author": "Pavilion team",
-	"version": "1.0.0",
-	"modType": "Compatibility",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "HotA Game Balance - Heroes compatibility",
+	"description" : "Adapts Pavilion creature and Meteor Shower specialties to HotA Game Balance.",
+	"author" : "Pavilion team",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends": [
+	"depends" : [
 		"hota.gamebalance.heroes"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/heroes.json"
 	],
-	"english": {
-		"translations": [
+	"english" : {
+		"translations" : [
 			"translations/english.json"
 		]
 	},
-	"polish": {
-		"name": "Zgodność z balansem bohaterów HotA",
-		"translations": [
+	"polish" : {
+		"name" : "Zgodność z balansem bohaterów HotA",
+		"translations" : [
 			"translations/polish.json"
 		]
 	}

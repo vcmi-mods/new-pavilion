@@ -398,5 +398,6 @@
 	"spell.new-pavilion.dunes-terrain.magicCarpet.description.advanced": "{Magiczny dywan}",
 	"spell.new-pavilion.desertBlessing.description.advanced": "{Dobrodziejstwo Pustyni}\n\nUrodzeni pośród piasków pustyni, otrzymują od niej pokrzepienie.\n",
 	"spell.new-pavilion.dunes-terrain.magicCarpet.description.expert": "{Magiczny dywan}",
-	"spell.new-pavilion.desertBlessing.description.expert": "{Dobrodziejstwo Pustyni}\n\nUrodzeni pośród piasków pustyni, otrzymują od niej pokrzepienie.\n"
+	"spell.new-pavilion.desertBlessing.description.expert": "{Dobrodziejstwo Pustyni}\n\nUrodzeni pośród piasków pustyni, otrzymują od niej pokrzepienie.\n",
+	"mod.hotagamebalance.name": "Zgodność z balansem bohaterów HotA"
 }
