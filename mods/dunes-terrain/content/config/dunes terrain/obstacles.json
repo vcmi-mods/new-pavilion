@@ -196,9 +196,7 @@
 	},
 	// this is a duplicate for some reason
 	"dunesCactus3" : {
-		"allowedTerrains" : [
-			"dunes"
-		], //to change later
+		"allowedTerrains" : [], //to change later
 		"specialBattlefields" : [],
 		"width" : 2,
 		"height" : 4,

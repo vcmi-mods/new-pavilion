@@ -15,6 +15,9 @@
 				"kingdomOverviewImage" : "dunes Dwarf/flagport.def",
 				"templates" : {
 					"default" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
 						"animation" : "dunes Dwarf/desertDwarfDwell.def",
 						"mask" : [
 							"VVV",
@@ -34,6 +37,9 @@
 				"kingdomOverviewImage" : "objects/flagports/dw01.def",
 				"templates" : {
 					"default" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
 						"animation" : "objects/carpetSeller",
 						"mask" : [
 							"VVV",
