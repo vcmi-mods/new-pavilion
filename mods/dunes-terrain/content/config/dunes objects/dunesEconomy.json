@@ -1,11 +1,11 @@
 {
-	"core:campfire": {
-		"types": {
-			"campfire": {
-				"templates": {
-					"dunesQA03Campfire": {
-						"animation": "AVXcfds0",
-						"mask": [
+	"core:campfire" : {
+		"types" : {
+			"campfire" : {
+				"templates" : {
+					"dunesQA03Campfire" : {
+						"animation" : "AVXcfds0",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -13,7 +13,7 @@
 							"VVVVVVVV",
 							"VVVVVVVA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dunes"
 						]
 					}
@@ -21,13 +21,13 @@
 			}
 		}
 	},
-	"core:creatureBank": {
-		"types": {
-			"medusaStore": {
-				"templates": {
-					"dunesQA03MedusaStore": {
-						"animation": "AVXbnk50",
-						"mask": [
+	"core:creatureBank" : {
+		"types" : {
+			"medusaStore" : {
+				"templates" : {
+					"dunesQA03MedusaStore" : {
+						"animation" : "AVXbnk50",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -35,30 +35,30 @@
 							"VVVVVVVV",
 							"VVVVVVAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dunes"
 						]
 					}
 				}
 			},
-			"sphinxZiggurat": {
-				"templates": {
-					"base": {
-						"allowedTerrains": {
-							"append": "dunes"
+			"sphinxZiggurat" : {
+				"templates" : {
+					"base" : {
+						"allowedTerrains" : {
+							"append" : "dunes"
 						}
 					}
 				}
 			}
 		}
 	},
-	"core:cartographer": {
-		"types": {
-			"cartographerLand": {
-				"templates": {
-					"dunesQA03CartographerLand": {
-						"animation": "AVXmaps0",
-						"mask": [
+	"core:cartographer" : {
+		"types" : {
+			"cartographerLand" : {
+				"templates" : {
+					"dunesQA03CartographerLand" : {
+						"animation" : "AVXmaps0",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -66,7 +66,7 @@
 							"VVVVVVVV",
 							"VVVVVVAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dunes"
 						]
 					}
@@ -74,13 +74,13 @@
 			}
 		}
 	},
-	"core:oasis": {
-		"types": {
-			"oasis": {
-				"templates": {
-					"dunesQA03Oasis": {
-						"animation": "AVXosis0",
-						"mask": [
+	"core:oasis" : {
+		"types" : {
+			"oasis" : {
+				"templates" : {
+					"dunesQA03Oasis" : {
+						"animation" : "AVXosis0",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -88,7 +88,7 @@
 							"VVVVVVBB",
 							"VVVVVVAA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dunes"
 						]
 					}
@@ -96,13 +96,13 @@
 			}
 		}
 	},
-	"core:pyramid": {
-		"types": {
-			"pyramid": {
-				"templates": {
-					"dunesQA03Pyramid": {
-						"animation": "AVXprmd0",
-						"mask": [
+	"core:pyramid" : {
+		"types" : {
+			"pyramid" : {
+				"templates" : {
+					"dunesQA03Pyramid" : {
+						"animation" : "AVXprmd0",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -110,7 +110,7 @@
 							"VVVVVVVV",
 							"VVVVVVBA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dunes"
 						]
 					}
