@@ -35,7 +35,7 @@
 			"dunesCryst_01",
 			"dunesCryst_02",
 			"dunesCryst_03",
-			"dunesCryst_01"
+			"dunesCryst_04"
 		]
 	},
 	"dunesRuin" : {
@@ -94,9 +94,7 @@
 			"objectType" : "lake"
 		},
 		"templates" : [
-			"duneOasis01",
-			"duneOasis02",
-			"duneOasis03"
+			"duneOasis01"
 		]
 	},
 	"dunesCactus" : {

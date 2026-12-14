@@ -3,8 +3,13 @@
 	"description" : "Assets for dunes terrain. \nSpecial thanks for Avatar and Witchking. \nMusic from: https://pixabay.com/pl/users/artslop_flodur-1985637/ ",
 	"author" : "edeksumo, lillith",
 	"contact" : "edeksumo@gmail.com",
-	"version" : "1.1.2",
+	"version" : "1.1.3",
 	"changelog" : {
+		"1.1.3" : [
+			"Fixed Dunes dwelling terrain restrictions, river delta names and crystal biome variants.",
+			"Reduced oversized decorative oases in random maps and expanded adventure object coverage, including Ziggurat.",
+			"Removed duplicate cactus from random battles while keeping its identifier; cleaned obsolete graphics."
+		],
 		"1.1.1" : [
 			"Keep sand native to Pavilion when adding dunes."
 		],
@@ -34,7 +39,7 @@
 		]
 	},
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"modType" : "Objects",
 	"conflicts" : [],
@@ -69,6 +74,7 @@
 		"config/dunes objects/dunesDeltas.json",
 		"config/dunes objects/dunesFromWog.json",
 		"config/dunes objects/dunesMines.json",
+		"config/dunes objects/dunesEconomy.json",
 		"config/dunes dwellings/dwellings.json"
 	],
 	"biomes" : [
