@@ -327,5 +327,10 @@
 		"translations" : [
 			"translation/ukrainian.json"
 		]
+	},
+	"belarusian" : {
+		"translations" : [
+			"translation/belarusian.json"
+		]
 	}
 }
