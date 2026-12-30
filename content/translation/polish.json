@@ -15,7 +15,6 @@
 	"spell.new-pavilion.blessingSeal.description.basic": "Rozprasza dobroczynne efekty i blokuje 23 standardowe zaklęcia, w tym Uleczenie, Wskrzeszenie i Ożywienie umarłych. Rozproszenie pozostaje dostępne.",
 	"spell.new-pavilion.blessingSeal.description.advanced": "Rozprasza dobroczynne efekty i blokuje 23 standardowe zaklęcia, w tym Uleczenie, Wskrzeszenie i Ożywienie umarłych. Rozproszenie pozostaje dostępne.",
 	"spell.new-pavilion.blessingSeal.description.expert": "Rozprasza dobroczynne efekty i blokuje 23 standardowe zaklęcia, w tym Uleczenie, Wskrzeszenie i Ożywienie umarłych. Rozproszenie pozostaje dostępne.",
-	"script.new-pavilion.lifeEaterAfterAttack.description": "Pożeracz życia: +3 maksymalne PŻ na stworzenie na 3 rundy po każdym trafieniu wręcz zadającym obrażenia (kumuluje się)",
 	"creatures.new-pavilion.sunAmmut.bonus.lifeEater": "Pożeracz życia: +3 maks. PŻ/jednostkę za trafienie wręcz z obrażeniami; 3 rundy; kumuluje się",
 	"creatures.new-pavilion.ammut.bonus.stackExperience6": "Szarża: +5% obrażeń za pole",
 	"creatures.new-pavilion.ammut.bonus.stackExperience7": "Dodatkowy atak wręcz",
