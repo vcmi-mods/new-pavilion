@@ -1,25 +1,27 @@
-Advance through burning sands with **Pavilion**, a desert faction forged by
-ancient rites, sacred beasts, and uncompromising discipline. Pavilion favors
-smart positioning, steady pressure, and high-value late game units that become
-more dangerous the longer a battle lasts.
+Наступайце праз пякучыя пяскі разам з **Павільёнам** — пустыннай фракцыяй,
+загартаванай старажытнымі абрадамі, свяшчэннымі звярамі і непахіснай
+дысцыплінай. Павільён аддае перавагу разумнаму пазіцыянаванню, няўхільнаму ціску
+і каштоўным істотам высокіх узроўняў, якія становяцца тым небяспечнейшымі, чым
+даўжэй цягнецца бой.
 
-Its army grows in clear stages: **Whippers** and **Wadjets** secure the early
-tempo, **Camel Riders** and **Desert Warriors** exploit sand mobility, and the
-upper tiers - **High Priestesses**, **Ammuts**, **Sphinx Oracles**, and **Divine
-Anubians** - deliver control, sustain, and decisive finishing power. Signature
-mechanics such as **Sand Runner**, terrain-driven **Desert Blessing**, anti-buff
-pressure via **Cruel Fate**, and regeneration on top creatures reward deliberate
-tactical play.
+Яго войска развіваецца паслядоўна: **Бізуншчыкі** і **Уаджыты** задаюць ранні
+тэмп, **Вершнікі на вярблюдах** і **Пустынныя воіны** выкарыстоўваюць
+мабільнасць на пяску, а вышэйшыя ўзроўні — **Вярхоўныя жрыцы**, **Аматы**,
+**Сфінксы-аракулы** і **Боскія анубійцы** — забяспечваюць кантроль,
+выжывальнасць і вырашальны ўдар. Фірмовыя механікі, такія як **Бегун па пяску**,
+прывязанае да мясцовасці **Благаславенне пустыні**, зняцце бонусаў праз
+**Жорсткі лёс** і рэгенерацыя ў найвышэйшых істот, узнагароджваюць прадуманую
+тактычную гульню.
 
-Pavilion’s town development supports both economy and momentum: full
-fortifications, complete creature growth chain, and key structures like the
-**Idol** (hero experience), **Treasury** (daily gold), **Healers' Guild**
-(access to the **Emergency Tent**), and **Simoom** as the grail centerpiece for
-growth, income, and siege defense speed.
+Развіццё горада Павільён падтрымлівае і эканоміку, і тэмп: поўныя ўмацаванні,
+поўны ланцужок прыросту істот і ключавыя пабудовы, такія як **Ідал** (досвед
+героя), **Скарбніца** (штодзённае золата), **Гільдыя лекараў** (доступ да
+**Палявога шатра**) і **Самум** як галоўная пабудова Ґрааля для прыросту, даходу
+і хуткасці пры абароне ў аблозе.
 
-The faction is further reinforced by dedicated heroes and classes (**Vizier**,
-**Embalmer**), thematic artifacts such as **Golden Scarab**, **Mask of the
-Desert King**, **Sun Shield**, **Staff of Sand**, and **Ring of Scorching**,
-plus additional desert-themed world content.
+Фракцыю дадаткова ўзмацняюць адмысловыя героі і класы (**Візір**,
+**Бальзамавальнік**), тэматычныя артэфакты накшталт **Залатога скарабея**,
+**Маскі цара пустыні**, **Сонечнага шчыта**, **Посаха пяску** і **Пярсцёнка
+спёкі**, а таксама дадатковы пустынны кантэнт свету.
 
 ---
